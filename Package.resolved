@@ -1,5 +1,5 @@
 {
-  "originHash" : "6672a0b63bd6fba6abbfc3c4d5e2658a8b6d31dba4361b12f28706a8213990e9",
+  "originHash" : "1302fe7788ef83486ed5d80104c5db809445f58b02f93b663ac692205f7c7da0",
   "pins" : [
     {
       "identity" : "sparkle",
@@ -24,8 +24,8 @@
       "kind" : "remoteSourceControl",
       "location" : "https://github.com/migueldeicaza/SwiftTerm",
       "state" : {
-        "revision" : "7691f85b222a67a66b58499e1b2647443cf0dda7",
-        "version" : "1.18.0"
+        "revision" : "222bb3b8dfeeb64ebc37873f5564e5fd241fcbb5",
+        "version" : "1.21.0"
       }
     }
   ],
